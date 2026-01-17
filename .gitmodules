@@ -1,0 +1,3 @@
+[submodule "00-project-references"]
+	path = 00-project-references
+	url = git@kibocha:codelf-solutions/00-project-references.git

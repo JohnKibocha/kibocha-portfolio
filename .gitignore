@@ -1,0 +1,91 @@
+# ============================================
+# PROJECT REFERENCES AND AGENT FILES (CRITICAL)
+# ============================================
+# MANDATORY: These files contain internal logic and MUST remain local-only
+
+00-project-references/
+.cursor/
+.github/copilot-instructions/
+AGENTS.md
+RULE.md
+.github
+copilot-instructions.md
+
+# ============================================
+# TEMPORARY FILES
+# ============================================
+scripts.tmp/
+.bkp/
+
+# ============================================
+# SECRETS (CRITICAL - ZERO TOLERANCE)
+# ============================================
+.env*
+!.env.example
+*.key
+*.pem
+credentials.json
+secrets/
+config/secrets.yml
+*_key
+*_secret
+*_password
+
+# ============================================
+# DEPENDENCIES
+# ============================================
+node_modules/
+venv/
+target/
+bower_components/
+
+# ============================================
+# BUILD OUTPUTS
+# ============================================
+dist/
+build/
+.next/
+.out/
+.nuxt/
+.svelte-kit/
+coverage/
+
+# ============================================
+# CACHES
+# ============================================
+.cache/
+.jest/
+.vite/
+.webpack/
+.jspm-cache/
+.sass-cache/
+*.tsbuildinfo
+
+# ============================================
+# LOGS
+# ============================================
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ============================================
+# IDE AND EDITOR FILES
+# ============================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*.local
+
+# ============================================
+# OS SPECIFIC FILES
+# ============================================
+.DS_Store
+Thumbs.db
+Desktop.ini
+Zone.Identifier
+*:Zone.Identifier
+*.Zone.Identifier
