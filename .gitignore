@@ -3,13 +3,13 @@
 # ============================================
 # MANDATORY: These files contain internal logic and MUST remain local-only
 
-00-project-references/
+#00-project-references/
+#.github
+#docs/
 .cursor/
-.github/copilot-instructions/
 AGENTS.md
 RULE.md
-.github
-copilot-instructions.md
+
 
 # ============================================
 # TEMPORARY FILES

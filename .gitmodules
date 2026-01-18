@@ -1,3 +1,6 @@
 [submodule "00-project-references"]
 	path = 00-project-references
 	url = git@kibocha:codelf-solutions/00-project-references.git
+[submodule "docs"]
+	path = docs
+	url = git@kibocha:JohnKibocha/kibocha-portfolio-docs.git
